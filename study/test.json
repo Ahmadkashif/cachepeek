@@ -1,0 +1,400 @@
+{
+ "half": "test",
+ "cases": 136,
+ "families": 106,
+ "answers": 1394,
+ "scores": {
+  "all": {
+   "answers": 1394,
+   "simple rule": {
+    "right": 825,
+    "by family": 0.608,
+    "old copy not foreseen": 36,
+    "old copy foreseen in vain": 533
+   },
+   "the standard": {
+    "right": 1096,
+    "by family": 0.756,
+    "old copy not foreseen": 139,
+    "old copy foreseen in vain": 159
+   },
+   "cachepeek": {
+    "right": 1186,
+    "by family": 0.834,
+    "old copy not foreseen": 105,
+    "old copy foreseen in vain": 103
+   },
+   "hishel": {
+    "right": 1137,
+    "by family": 0.78,
+    "old copy not foreseen": 106,
+    "old copy foreseen in vain": 151
+   }
+  },
+  "ordinary": {
+   "answers": 891,
+   "simple rule": {
+    "right": 554,
+    "by family": 0.654,
+    "old copy not foreseen": 14,
+    "old copy foreseen in vain": 323
+   },
+   "the standard": {
+    "right": 741,
+    "by family": 0.785,
+    "old copy not foreseen": 59,
+    "old copy foreseen in vain": 91
+   },
+   "cachepeek": {
+    "right": 797,
+    "by family": 0.87,
+    "old copy not foreseen": 52,
+    "old copy foreseen in vain": 42
+   },
+   "hishel": {
+    "right": 769,
+    "by family": 0.829,
+    "old copy not foreseen": 60,
+    "old copy foreseen in vain": 62
+   }
+  },
+  "odd": {
+   "answers": 503,
+   "simple rule": {
+    "right": 271,
+    "by family": 0.541,
+    "old copy not foreseen": 22,
+    "old copy foreseen in vain": 210
+   },
+   "the standard": {
+    "right": 355,
+    "by family": 0.712,
+    "old copy not foreseen": 80,
+    "old copy foreseen in vain": 68
+   },
+   "cachepeek": {
+    "right": 389,
+    "by family": 0.781,
+    "old copy not foreseen": 53,
+    "old copy foreseen in vain": 61
+   },
+   "hishel": {
+    "right": 368,
+    "by family": 0.708,
+    "old copy not foreseen": 46,
+    "old copy foreseen in vain": 89
+   }
+  },
+  "chrome": {
+   "answers": 110,
+   "simple rule": {
+    "right": 64,
+    "by family": 0.596,
+    "old copy not foreseen": 3,
+    "old copy foreseen in vain": 43
+   },
+   "the standard": {
+    "right": 92,
+    "by family": 0.805,
+    "old copy not foreseen": 9,
+    "old copy foreseen in vain": 9
+   },
+   "cachepeek": {
+    "right": 99,
+    "by family": 0.89,
+    "old copy not foreseen": 5,
+    "old copy foreseen in vain": 6
+   },
+   "hishel": {
+    "right": 98,
+    "by family": 0.861,
+    "old copy not foreseen": 5,
+    "old copy foreseen in vain": 7
+   }
+  },
+  "firefox": {
+   "answers": 110,
+   "simple rule": {
+    "right": 60,
+    "by family": 0.56,
+    "old copy not foreseen": 1,
+    "old copy foreseen in vain": 49
+   },
+   "the standard": {
+    "right": 82,
+    "by family": 0.697,
+    "old copy not foreseen": 10,
+    "old copy foreseen in vain": 18
+   },
+   "cachepeek": {
+    "right": 90,
+    "by family": 0.799,
+    "old copy not foreseen": 9,
+    "old copy foreseen in vain": 11
+   },
+   "hishel": {
+    "right": 90,
+    "by family": 0.777,
+    "old copy not foreseen": 5,
+    "old copy foreseen in vain": 15
+   }
+  },
+  "safari": {
+   "answers": 110,
+   "simple rule": {
+    "right": 62,
+    "by family": 0.578,
+    "old copy not foreseen": 4,
+    "old copy foreseen in vain": 44
+   },
+   "the standard": {
+    "right": 98,
+    "by family": 0.871,
+    "old copy not foreseen": 6,
+    "old copy foreseen in vain": 6
+   },
+   "cachepeek": {
+    "right": 98,
+    "by family": 0.871,
+    "old copy not foreseen": 5,
+    "old copy foreseen in vain": 7
+   },
+   "hishel": {
+    "right": 96,
+    "by family": 0.831,
+    "old copy not foreseen": 6,
+    "old copy foreseen in vain": 8
+   }
+  },
+  "nginx": {
+   "answers": 134,
+   "simple rule": {
+    "right": 101,
+    "by family": 0.803,
+    "old copy not foreseen": 1,
+    "old copy foreseen in vain": 32
+   },
+   "the standard": {
+    "right": 104,
+    "by family": 0.734,
+    "old copy not foreseen": 22,
+    "old copy foreseen in vain": 8
+   },
+   "cachepeek": {
+    "right": 110,
+    "by family": 0.792,
+    "old copy not foreseen": 17,
+    "old copy foreseen in vain": 7
+   },
+   "hishel": {
+    "right": 108,
+    "by family": 0.76,
+    "old copy not foreseen": 19,
+    "old copy foreseen in vain": 7
+   }
+  },
+  "apache": {
+   "answers": 133,
+   "simple rule": {
+    "right": 70,
+    "by family": 0.539,
+    "old copy not foreseen": 3,
+    "old copy foreseen in vain": 60
+   },
+   "the standard": {
+    "right": 110,
+    "by family": 0.809,
+    "old copy not foreseen": 5,
+    "old copy foreseen in vain": 18
+   },
+   "cachepeek": {
+    "right": 115,
+    "by family": 0.858,
+    "old copy not foreseen": 5,
+    "old copy foreseen in vain": 13
+   },
+   "hishel": {
+    "right": 114,
+    "by family": 0.835,
+    "old copy not foreseen": 2,
+    "old copy foreseen in vain": 17
+   }
+  },
+  "squid": {
+   "answers": 134,
+   "simple rule": {
+    "right": 81,
+    "by family": 0.617,
+    "old copy not foreseen": 1,
+    "old copy foreseen in vain": 52
+   },
+   "the standard": {
+    "right": 106,
+    "by family": 0.785,
+    "old copy not foreseen": 11,
+    "old copy foreseen in vain": 17
+   },
+   "cachepeek": {
+    "right": 114,
+    "by family": 0.847,
+    "old copy not foreseen": 13,
+    "old copy foreseen in vain": 7
+   },
+   "hishel": {
+    "right": 110,
+    "by family": 0.811,
+    "old copy not foreseen": 8,
+    "old copy foreseen in vain": 16
+   }
+  },
+  "varnish": {
+   "answers": 130,
+   "simple rule": {
+    "right": 86,
+    "by family": 0.685,
+    "old copy not foreseen": 1,
+    "old copy foreseen in vain": 43
+   },
+   "the standard": {
+    "right": 104,
+    "by family": 0.763,
+    "old copy not foreseen": 14,
+    "old copy foreseen in vain": 12
+   },
+   "cachepeek": {
+    "right": 111,
+    "by family": 0.833,
+    "old copy not foreseen": 9,
+    "old copy foreseen in vain": 10
+   },
+   "hishel": {
+    "right": 103,
+    "by family": 0.74,
+    "old copy not foreseen": 12,
+    "old copy foreseen in vain": 15
+   }
+  },
+  "trafficserver": {
+   "answers": 133,
+   "simple rule": {
+    "right": 78,
+    "by family": 0.597,
+    "old copy not foreseen": 8,
+    "old copy foreseen in vain": 47
+   },
+   "the standard": {
+    "right": 101,
+    "by family": 0.722,
+    "old copy not foreseen": 19,
+    "old copy foreseen in vain": 13
+   },
+   "cachepeek": {
+    "right": 119,
+    "by family": 0.887,
+    "old copy not foreseen": 5,
+    "old copy foreseen in vain": 9
+   },
+   "hishel": {
+    "right": 107,
+    "by family": 0.767,
+    "old copy not foreseen": 15,
+    "old copy foreseen in vain": 11
+   }
+  },
+  "haproxy": {
+   "answers": 133,
+   "simple rule": {
+    "right": 71,
+    "by family": 0.549,
+    "old copy not foreseen": 2,
+    "old copy foreseen in vain": 60
+   },
+   "the standard": {
+    "right": 103,
+    "by family": 0.751,
+    "old copy not foreseen": 8,
+    "old copy foreseen in vain": 22
+   },
+   "cachepeek": {
+    "right": 109,
+    "by family": 0.809,
+    "old copy not foreseen": 9,
+    "old copy foreseen in vain": 15
+   },
+   "hishel": {
+    "right": 109,
+    "by family": 0.796,
+    "old copy not foreseen": 4,
+    "old copy foreseen in vain": 20
+   }
+  },
+  "caddy": {
+   "answers": 134,
+   "simple rule": {
+    "right": 66,
+    "by family": 0.486,
+    "old copy not foreseen": 7,
+    "old copy foreseen in vain": 61
+   },
+   "the standard": {
+    "right": 93,
+    "by family": 0.657,
+    "old copy not foreseen": 16,
+    "old copy foreseen in vain": 25
+   },
+   "cachepeek": {
+    "right": 113,
+    "by family": 0.812,
+    "old copy not foreseen": 15,
+    "old copy foreseen in vain": 6
+   },
+   "hishel": {
+    "right": 95,
+    "by family": 0.663,
+    "old copy not foreseen": 14,
+    "old copy foreseen in vain": 25
+   }
+  },
+  "fastly": {
+   "answers": 133,
+   "simple rule": {
+    "right": 86,
+    "by family": 0.663,
+    "old copy not foreseen": 5,
+    "old copy foreseen in vain": 42
+   },
+   "the standard": {
+    "right": 103,
+    "by family": 0.738,
+    "old copy not foreseen": 19,
+    "old copy foreseen in vain": 11
+   },
+   "cachepeek": {
+    "right": 108,
+    "by family": 0.787,
+    "old copy not foreseen": 13,
+    "old copy foreseen in vain": 12
+   },
+   "hishel": {
+    "right": 107,
+    "by family": 0.764,
+    "old copy not foreseen": 16,
+    "old copy foreseen in vain": 10
+   }
+  }
+ },
+ "ahead by": {
+  "simple rule": [
+   0.154,
+   0.302
+  ],
+  "the standard": [
+   0.048,
+   0.113
+  ],
+  "hishel": [
+   0.015,
+   0.091
+  ]
+ }
+}
